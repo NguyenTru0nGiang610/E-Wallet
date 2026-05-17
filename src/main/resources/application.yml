@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: mini-e-wallet
+  datasource:
+    url: jdbc:mysql://localhost:3307/ewallet?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ewallet
+    password: ewallet
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/ewallet
+
+server:
+  port: 8080
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
